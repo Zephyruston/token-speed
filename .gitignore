@@ -1,0 +1,11 @@
+# Local provider credentials — never commit
+.claude/settings.json
+.claude/settings.local.json
+
+# Types the engine writes when it loads the plugin
+.claude-plugin/types/
+
+# Dependencies and local artifacts
+node_modules/
+*.log
+.DS_Store

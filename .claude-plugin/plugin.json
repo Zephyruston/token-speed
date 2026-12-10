@@ -1,0 +1,9 @@
+{
+  "name": "token-speed",
+  "version": "0.1.0",
+  "description": "Token speed line in the prompt hint: first-token latency, session average, live tokens/second",
+  "author": {
+    "name": "Zephyruston"
+  },
+  "license": "MIT"
+}

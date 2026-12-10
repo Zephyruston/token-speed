@@ -1,0 +1,13 @@
+{
+  "name": "token-speed",
+  "description": "Claude Code mod: a token-speed metrics line under the prompt.",
+  "owner": {
+    "name": "Zephyruston"
+  },
+  "plugins": [
+    {
+      "name": "token-speed",
+      "source": "./"
+    }
+  ]
+}

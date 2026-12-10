@@ -1,0 +1,18 @@
+{
+  "name": "token-speed",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Claude Code mod: token speed metrics (TTFT / avg / now) ported from deepseek-harness",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test src/metrics.spec.ts",
+    "test:plugin": "claude plugin test .",
+    "validate": "claude plugin validate .",
+    "check": "npm test && npm run validate && npm run test:plugin",
+    "sync:mod": "node scripts/sync-mod.mjs"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
